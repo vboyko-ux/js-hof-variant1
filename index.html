@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FP Library by V.Boyko</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>⚡ Functional Data Library</h1>
+            <p>Розробник: Вадим Бойко | Практична робота 8</p>
+        </header>
+
+        <div class="grid">
+            <div class="card">
+                <h2>1. Базові HOF (myMap, myFilter, myReduce)</h2>
+                <p class="desc">Дані: масив чисел [1, 2, 3, 4, 5, 6]</p>
+                <div class="buttons">
+                    <button id="btnMap">myMap (x * 2)</button>
+                    <button id="btnFilter">myFilter (парні)</button>
+                    <button id="btnReduce">myReduce (сума)</button>
+                </div>
+                <pre id="outBasic" class="output">Очікування дії...</pre>
+            </div>
+
+            <div class="card">
+                <h2>2. Композиція (compose / pipe)</h2>
+                <p class="desc">Ланцюжок: текст -> uppercase -> додати смайл</p>
+                <div class="buttons">
+                    <button id="btnCompose">Run Compose (Right to Left)</button>
+                    <button id="btnPipe">Run Pipe (Left to Right)</button>
+                </div>
+                <pre id="outCompose" class="output">Очікування дії...</pre>
+            </div>
+
+            <div class="card">
+                <h2>3. Curry & Partial</h2>
+                <p class="desc">Функція обчислення знижки</p>
+                <div class="buttons">
+                    <button id="btnCurry">Curry (50% знижка на 1000)</button>
+                    <button id="btnPartial">Partial (Податок 20% на 500)</button>
+                </div>
+                <pre id="outCurry" class="output">Очікування дії...</pre>
+            </div>
+
+            <div class="card">
+                <h2>4. Memoize (Кешування)</h2>
+                <p class="desc">Обчислення факторіалу (важка операція)</p>
+                <div class="buttons">
+                    <button id="btnMemo1">Факторіал 50 (Перший раз)</button>
+                    <button id="btnMemo2">Факторіал 50 (З кешу)</button>
+                </div>
+                <pre id="outMemo" class="output">Очікування дії...</pre>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
